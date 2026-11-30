@@ -8,17 +8,19 @@ git clone https://github.com/whokeq/mamo2026.git
 # Виртуальное окружение
 В терминале, открытом в корне проекта выполните:
 используется 11 версия питона(можно установить по ссылке : https://www.python.org/downloads/)
+
 винда 
 ```powershell
-- python -m venv .venv или  py -3.11 -m venv .venv
+python -m venv .venv
+py -3.11 -m venv .venv #еще один способ
 ```
 мак
 ```powershell
-- python3 -m venv venv 
+python3 -m venv venv 
 ```
 линукс
 ```powershell
-- python3.11 -m venv .venv 
+python3.11 -m venv .venv 
 ```
 
 Если возникает ошибка из-за отсутствия venv,
@@ -33,24 +35,25 @@ sudo apt install python3.11-venv
 ```
 
 активируйте виртуальное окружение с помощью комманды 
+
 винда
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 мак
 ```powershell
-- source venv/bin/activate
+source venv/bin/activate
 ```
 линукс
 ```powershell
-- source .venv/bin/activate
+source .venv/bin/activate
 ```
 
 # Зависимости
 С активированным окружением выполните команды по очереди:
 ```powershell
-- python -m pip install --upgrade pip #обновляет сам пакетный менеджер pip до самой последней версии.
-- python -m pip install -r requirements.txt #установка зависимостей
+python -m pip install --upgrade pip #обновляет сам пакетный менеджер pip до самой последней версии.
+python -m pip install -r requirements.txt #установка зависимостей
 ```
 
 # Работа с данными
