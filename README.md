@@ -8,9 +8,18 @@ git clone https://github.com/whokeq/mamo2026.git
 используется 11 версия питона(можно установить по ссылке : https://www.python.org/downloads/)
 python -m venv .venv или  py -3.11 -m venv .venv(винда) 
 python3 -m venv venv (мак)
+python3.11 -m venv .venv (линукс)
 
-активируйте виртуальное окружение с помощью комманды .\.venv\Scripts\Activate.ps1(винда) 
+Если возникает ошибка из-за отсутствия venv,
+в Ubuntu установите необходимый пакет:
+
+sudo apt update
+sudo apt install python3.11-venv
+
+активируйте виртуальное окружение с помощью комманды 
+.\.venv\Scripts\Activate.ps1(винда) 
 source venv/bin/activate  (мак)
+source .venv/bin/activate(линукс)
 
 # Зависимости
 С активированным окружением выполните команды по очереди:
@@ -27,6 +36,6 @@ python -m pip install -r requirements.txt(установка зависимос�
 
 # Открытие проекта
 Выполните:
-python -m jupyter lab
+python -m jupyter lab 
 По ссылке откроется JupyterLab. Откройте solution.ipynb и выполните ячейки по порядку сверху вниз (run all cells).
 выход : CTRL + C
