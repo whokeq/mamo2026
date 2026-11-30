@@ -11,16 +11,15 @@ git clone https://github.com/whokeq/mamo2026.git
 
 винда 
 ```powershell
-python -m venv .venv
-py -3.11 -m venv .venv #еще один способ
+py -3.11 -m venv .venv
 ```
 мак
 ```powershell
-python3 -m venv venv 
+python3.11 -m venv .venv
 ```
 линукс
 ```powershell
-python3.11 -m venv .venv 
+python3.11 -m venv .venv
 ```
 
 Если возникает ошибка из-за отсутствия venv,
@@ -42,7 +41,7 @@ sudo apt install python3.11-venv
 ```
 мак
 ```powershell
-source venv/bin/activate
+source .venv/bin/activate
 ```
 линукс
 ```powershell
