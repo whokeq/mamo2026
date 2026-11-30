@@ -17,7 +17,9 @@
 - sudo apt install python3.11-venv
 
 активируйте виртуальное окружение с помощью комманды 
-- .\.venv\Scripts\Activate.ps1(винда) 
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
 - source venv/bin/activate  (мак)
 - source .venv/bin/activate(линукс)
 
