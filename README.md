@@ -56,6 +56,11 @@ source .venv/bin/activate
 source .venv/bin/activate
 ```
 
+винда 
+```gitBush
+python -m pip install jupyterlab
+```
+
 # Зависимости
 С активированным окружением выполните команды по очереди:
 ```powershell
