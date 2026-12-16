@@ -13,6 +13,9 @@ git clone https://github.com/whokeq/mamo2026.git
 ```powershell
 py -3.11 -m venv .venv
 ```
+```gitBash
+python -m venv .venv
+```
 мак
 ```powershell
 python3.11 -m venv .venv
@@ -39,6 +42,11 @@ sudo apt install python3.11-venv
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
+
+```gitBash
+source .venv/Scripts/activate
+```
+
 мак
 ```powershell
 source .venv/bin/activate
